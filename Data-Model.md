@@ -4,17 +4,17 @@ To this end, there are a series of data objects maintaining local information us
 
 ## Queries
 
-Queries are the main data object in GaNCH, and are used to fetch data about organizations from Wikidata, and store the responses. Queries consist of a request, which is a SPARQL query to be send to the Wikidata Query Service (WQS), and a response, received as JSON and stored as text. In addition, queries have a title, to be used as a display label, and a scope, as we emit queries covering counties, regions (as defined by the Georgia Emergency Management Agency) and the state as a whole. Much of the site’s layout is designed around creating, reading, updating and deleting these queries.
+Queries are the main data object in GaNCH, and are used to fetch data about organizations from Wikidata, and store the responses. Queries consist of a request, which is a SPARQL query to be sent to the Wikidata Query Service (WQS), and a response, received as JSON and stored as text. In addition, queries have a title, to be used as a display label, and a scope, as we emit queries covering counties, regions (as defined by the Georgia Emergency Management Agency) and the state as a whole. Much of the site’s layout is designed around creating, reading, updating and deleting these queries.
 
 Queries belong to the user who created them.
 
-The basic lifecycle of a query begins with the storing of the SPARQL query (as the request), the title and scope, along with the ID of the user creating the object. When the object is saved to the database, a background job is launched transmitting the query to the WQS, and when the response is returned, it is added to the query and saved. In addition, the time of the query is logged and stored as part of the object.
+The basic lifecycle of a query begins with the storing of the SPARQL query (as the request), the title and scope, along with the ID of the user creating the object. When the object is saved to the database, a background job is launched transmitting the query to the Wikidata Query Service, and when the response is returned, it is added to the query and saved. In addition, the time of the query is logged and stored as part of the object.
 
-On the page, a particular query response is parsed and used to generate both a map and a table of the results. Links to an organization’s data record in WQS are also added.
+On the page, a particular query response is parsed and used to generate both a map and a table of the results. Links to an organization’s data record in Wikidata are also added.
 
 For convenience during project setup, we have a series of Rake tasks that can be run to generate county and region queries as batches, using lists of county/region identifiers stored in lib/data. The query for the State of Georgia as a whole, being a single query, can be created manually.
 
-The title field is used in generating easy-to-remember links to query display pages. Thus “Gema Region 4” can be found at /region/gema-region-4.  See the routing table in routes.rb for more information.
+The title field is used in generating easy-to-remember links to query display pages. Thus “GEMA Region 4” can be found at /region/gema-region-4.  See the routing table in routes.rb for more information.
 
 ## Recipients
 
