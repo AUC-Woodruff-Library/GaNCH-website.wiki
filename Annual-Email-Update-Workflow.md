@@ -2,7 +2,7 @@ The GaNCH website has a semi-automated mailer that will send pre-formatted messa
 
 ### Before you begin:
 * ___This tool should only be used once per year___, to avoid spamming the NCH organizations.
-* This annual email update will only go out to organizations who _publicly_ supply email addresses on their websites -- many organizations do not supply an email address publicly on their websites (i.e., they only supply a web form for email questions). Therefore, the email blast is a low-effort way to reach many organizations easily to check for updates.  We do not expect a manual review of _every_ organization on the GaNCH list.
+* This annual email update will only go out to organizations who _publicly_ supply email addresses on their websites -- many organizations do not supply an email address publicly on their websites (i.e., they only supply a web form for sending email messages to the organization). Therefore, the email blast is a low-effort way to reach many organizations easily to check for updates.  We do not expect a manual review of _every_ organization on the GaNCH list.
 * The email blast is sent from GALILEO's email servers, but the reply-to email address is ganch.project@gmail.com .  Any bounced messages will be received at this address for follow-up.
 
 ### Workflow:
