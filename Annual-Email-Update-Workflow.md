@@ -17,5 +17,5 @@ The GaNCH website has a semi-automated mailer that will send pre-formatted messa
 8. If the website / Facebook no longer lists _any_ email addresses, delete the statement "e-mail address ([P968](https://www.wikidata.org/wiki/Property:P968))" from the organization's Wikidata item
 9. Check the organization's website, Facebook, and the [Georgia Corporations Business Search](https://ecorp.sos.ga.gov/BusinessSearch/) to see if the organization has dissolved
     * If the organization is dissolved, add a "dissolved, abolished or demolished date ([P576](https://www.wikidata.org/wiki/Property:P576))" statement on the Wikidata item to indicate that the organization no longer exists (examples: [Atlanta Heritage Row](https://www.wikidata.org/wiki/Q96464881), [Dawn of Time Museum](https://www.wikidata.org/wiki/Q96607858))
-    * Add a Reference link to show where you found out that the organization is dissolved
+    * Use the [Wayback Machine](https://web.archive.org/save/) to get a snapshot of the page that shows the date that the organization dissolved.  Add that Wayback link as a Reference link to show where you found out that the organization is dissolved
     * Add the word "former" to the beginning of the Description field to help indicate that the organization is dissolved 
