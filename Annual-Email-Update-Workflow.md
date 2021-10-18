@@ -18,7 +18,7 @@ The GaNCH website has a semi-automated mailer that will send pre-formatted messa
 7. Look at each bounced email (i.e. "Undeliverable:", "Delivery Status Notification (Failure)", etc.)
 8. For each bounced email, review the organization's website / Facebook to see if a new email address is listed 
     * If not, reach out via phone, Facebook DM, or Twitter DM to request an active email address for the organization
-9. Review responses for any information that needs to be updated (see step 14)
+9. You may also receive email responses with information that needs to be updated. (see step 14)
 
 #### Removing out-of-date email addresses
 10. If the website / Facebook no longer lists *any* email addresses, delete the statement "e-mail address ([P968](https://www.wikidata.org/wiki/Property:P968))" from the organization's Wikidata item
