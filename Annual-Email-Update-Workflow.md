@@ -36,7 +36,7 @@ The GaNCH website has a semi-automated mailer that will send pre-formatted messa
 
 12. Use the [Wayback Machine](https://web.archive.org/save/) to get a snapshot of the web page that shows the date that the organization dissolved.  Add that Wayback link as a Reference link to show where you found out that the organization is dissolved.
 
-    Go to the Wayback Machine website and add the URL of the web page with the evidence that the organization has changed.  Click Save Page.
+    Go to the Wayback Machine website and paste the URL you want to snapshot.  Click Save Page.
     <kbd> ![Paste the url of the evidence web page and click Save](https://github.com/AUC-Woodruff-Library/GaNCH-data/blob/master/docs/images/annual_email_update_workflow_04.png) </kbd>
 
     Next 1) right-click the snapshot URL and 2) left-click on Copy Link
@@ -51,4 +51,4 @@ The GaNCH website has a semi-automated mailer that will send pre-formatted messa
 <kbd> ![Type "former" at the beginning of the Description, then click on "publish"](https://github.com/AUC-Woodruff-Library/GaNCH-data/blob/master/docs/images/annual_email_update_workflow_08.png) </kbd>
 
 #### Updating other record information
-14. If you find updated information (either from an email response or by looking at an organization's website/Facebook), update the information in Wikidata and include a Wayback Machine snapshot reference URL. 
+14. If you find updated information (either from an email response or by looking at an organization's website/Facebook), update the information in Wikidata and include a Wayback Machine snapshot reference URL (step 12 above). 
