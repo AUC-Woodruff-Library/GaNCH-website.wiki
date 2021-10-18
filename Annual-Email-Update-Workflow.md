@@ -8,21 +8,47 @@ The GaNCH website has a semi-automated mailer that will send pre-formatted messa
 
 ### Workflow:
 1. [Create a Wikidata account](https://www.wikidata.org/w/index.php?title=Special:CreateAccount&returnto=Wikidata%3AMain+Page). You'll stay logged in with this account while you edit Wikidata to keep all your edits recorded together.
+#### Sending the email blast
 2. Login to the GaNCH website at: https://ganch.auctr.edu/login *(Contact Cliff or Mandy for the login credentials)*
 3. Go to the Recipients page: https://ganch.auctr.edu/recipients
 4. Click on the blue "Send Reminders" link
 5. Confirm! to send the email blast
+#### Reviewing bounced messages & responses
 6. Log into Gmail using the ganch.project@gmail.com account *(Contact Cliff or Mandy for the login credentials)*
 7. Look at each bounced email (i.e. "Undeliverable:", "Delivery Status Notification (Failure)", etc.)
 8. For each bounced email, review the organization's website / Facebook to see if a new email address is listed 
     * If not, reach out via phone, Facebook DM, or Twitter DM to request an active email address for the organization
-9. If the website / Facebook no longer lists *any* email addresses, delete the statement "e-mail address ([P968](https://www.wikidata.org/wiki/Property:P968))" from the organization's Wikidata item
+9. Review responses for any information that needs to be updated (see step 14)
+
+#### Removing out-of-date email addresses
+10. If the website / Facebook no longer lists *any* email addresses, delete the statement "e-mail address ([P968](https://www.wikidata.org/wiki/Property:P968))" from the organization's Wikidata item
     * To do this, in Wikidata, scroll to “email address” and click "edit" then “remove” (icon with trash can).
 
+<kbd> ![Click on Edit](https://github.com/AUC-Woodruff-Library/GaNCH-data/blob/master/docs/images/annual_email_update_workflow_01.png) </kbd>
 
+<kbd> ![Click on Remove](https://github.com/AUC-Woodruff-Library/GaNCH-data/blob/master/docs/images/annual_email_update_workflow_02.png) </kbd>
 
-
-9. Check the organization's website, Facebook, and the [Georgia Corporations Business Search](https://ecorp.sos.ga.gov/BusinessSearch/) to see if the organization has dissolved
+#### Adding a dissolved date and reference for a dead organization
+11. Check the organization's website, Facebook, and the [Georgia Corporations Business Search](https://ecorp.sos.ga.gov/BusinessSearch/) to see if the organization has dissolved
     * If the organization is dissolved, add a "dissolved, abolished or demolished date ([P576](https://www.wikidata.org/wiki/Property:P576))" statement on the Wikidata item to indicate that the organization no longer exists (examples: [Atlanta Heritage Row](https://www.wikidata.org/wiki/Q96464881), [Dawn of Time Museum](https://www.wikidata.org/wiki/Q96607858))
-    * Use the [Wayback Machine](https://web.archive.org/save/) to get a snapshot of the page that shows the date that the organization dissolved.  Add that Wayback link as a Reference link to show where you found out that the organization is dissolved
-    * Add the word "former" to the beginning of the Description field to help indicate that the organization is dissolved 
+
+<kbd> ![Add dissolved date](https://github.com/AUC-Woodruff-Library/GaNCH-data/blob/master/docs/images/annual_email_update_workflow_03.png) </kbd>
+
+12. Use the [Wayback Machine](https://web.archive.org/save/) to get a snapshot of the web page that shows the date that the organization dissolved.  Add that Wayback link as a Reference link to show where you found out that the organization is dissolved.
+
+    Go to the Wayback Machine website and add the URL of the web page with the evidence that the organization has changed.  Click Save Page.
+    <kbd> ![Paste the url of the evidence web page and click Save](https://github.com/AUC-Woodruff-Library/GaNCH-data/blob/master/docs/images/annual_email_update_workflow_04.png) </kbd>
+
+    Next 1) right-click the snapshot URL and 2) left-click on Copy Link
+    <kbd> ![Right-click the snapshot URL and click on Copy Link](https://github.com/AUC-Woodruff-Library/GaNCH-data/blob/master/docs/images/annual_email_update_workflow_05.png) </kbd>
+
+    Back on Wikidata, 1) click on "add reference", then 2) add a reference URL with 3) the snapshot URL, and 4) click on publish
+    <kbd> ![Back on Wikidata, click on "add reference", then add a reference URL with the snapshot URL, and click on publish](https://github.com/AUC-Woodruff-Library/GaNCH-data/blob/master/docs/images/annual_email_update_workflow_06.png) </kbd>
+
+13. Add the word "former" to the beginning of the Description field to help indicate that the organization is dissolved.
+
+<kbd> ![Click on edit](https://github.com/AUC-Woodruff-Library/GaNCH-data/blob/master/docs/images/annual_email_update_workflow_07.png) </kbd>
+<kbd> ![Type "former" at the beginning of the Description, then click on "publish"](https://github.com/AUC-Woodruff-Library/GaNCH-data/blob/master/docs/images/annual_email_update_workflow_08.png) </kbd>
+
+#### Updating other record information
+14. If you find updated information (either from an email response or by looking at an organization's website/Facebook), update the information in Wikidata and include a Wayback Machine snapshot reference URL. 
