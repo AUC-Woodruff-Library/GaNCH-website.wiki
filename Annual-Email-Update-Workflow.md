@@ -34,7 +34,7 @@ The GaNCH website has a semi-automated mailer that will send pre-formatted messa
 
 <kbd> ![Add dissolved date](https://github.com/AUC-Woodruff-Library/GaNCH-data/blob/master/docs/images/annual_email_update_workflow_03.png) </kbd>
 
-12. Use the [Wayback Machine](https://web.archive.org/save/) to get a snapshot of the web page that shows the date that the organization dissolved.  Add that Wayback link as a Reference link to show where you found out that the organization is dissolved.
+12. Use the [Wayback Machine](https://web.archive.org/save/) to get a snapshot of the web page that shows the date that the organization dissolved.  Add that Wayback link as a Reference link to show where you found out that the organization is dissolved. **2023 Note:** The [Georgia Corporations Business Search](https://ecorp.sos.ga.gov/BusinessSearch/) now blocks the Wayback Machine and archive.today. If you need to cite GCBS, use the plain URL (i.e. "https://ecorp.sos.ga.gov/BusinessSearch/BusinessInformation?businessId=825842"), and a Retrieved date.  See below.
 
     Go to the Wayback Machine website and paste the URL you want to snapshot.  Click Save Page.
     <kbd> ![Paste the url of the evidence web page and click Save](https://github.com/AUC-Woodruff-Library/GaNCH-data/blob/master/docs/images/annual_email_update_workflow_04.png) </kbd>
@@ -44,6 +44,9 @@ The GaNCH website has a semi-automated mailer that will send pre-formatted messa
 
     Back on Wikidata, 1) click on "add reference", then 2) add a reference URL with 3) the snapshot URL, and 4) click on publish
     <kbd> ![Back on Wikidata, click on "add reference", then add a reference URL with the snapshot URL, and click on publish](https://github.com/AUC-Woodruff-Library/GaNCH-data/blob/master/docs/images/annual_email_update_workflow_06.png) </kbd>
+
+    **Note:** If you can't get a Wayback Machine snapshot, just include 1) the regular URL for the Reference URL and 2) a Retrieved date.
+    <kbd> ![If you can't get a Wayback Machine snapshot, include the regular URL and a retrieved date](https://github.com/AUC-Woodruff-Library/GaNCH-data/blob/master/docs/images/annual_email_update_workflow_06b.png) </kbd>
 
 13. Add the word "former" to the beginning of the Description field to help indicate that the organization is dissolved.
 
